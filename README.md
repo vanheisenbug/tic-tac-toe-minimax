@@ -1,1 +1,1 @@
-# tictactoe-minimax-algorithm
+## Practicing Backtracking and Minimax Algorithm
